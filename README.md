@@ -99,14 +99,6 @@ Para tornar a experiência mais imersiva, o jogo conta com efeitos sonoros duran
 * Evolução atual
 * Contador da partida
 
-```md
-![Tela Inicial](assets/readme/home.png)
-
-![Jogo](assets/readme/game.png)
-
-![Ranking](assets/readme/ranking.png)
-```
-
 ---
 
 ## 🚀 Tecnologias Utilizadas
