@@ -38,7 +38,7 @@ class SongsService {
     await stopAll();
     await audioGame.setReleaseMode(ReleaseMode.loop);
     await audioGame.play(
-      AssetSource('songs/sound_game.mp3'),
+      AssetSource('songs/soundBoard.mp3'),
       volume: 0.6,
     );
   }

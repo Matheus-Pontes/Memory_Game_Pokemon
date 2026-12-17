@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:google_fonts/google_fonts.dart';
 import 'package:memory_game_pokemon/database/database.dart';
 import 'package:memory_game_pokemon/pages/login.page.dart';
@@ -41,14 +41,15 @@ class _MyAppState extends State<MyApp> with WidgetsBindingObserver {
 
   @override
   Widget build(BuildContext context) {
+    final base = Theme.of(context).textTheme; // TextTheme do material_ui
+    final fonte = GoogleFonts.pressStart2p();
+
     return MaterialApp(
       debugShowCheckedModeBanner: false,
       color: Colors.transparent,
       home: LoginPage(),
       theme: ThemeData(
-        textTheme: GoogleFonts.pressStart2pTextTheme(
-          Theme.of(context).textTheme,
-        ),
+        textTheme: base.apply(fontFamily: fonte.fontFamily)
       ),
     );
   }

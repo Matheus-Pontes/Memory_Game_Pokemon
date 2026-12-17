@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:memory_game_pokemon/models/game_card.dart';
 
 Widget cardFront(GameCard card) {
